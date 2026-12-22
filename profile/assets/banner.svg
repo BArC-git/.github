@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+ <title id="title">BArC — Engineering and Development</title><desc id="desc">Dark navy technical grid, orbital arcs and a white BArC wordmark.</desc>
+ <defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081522"/><stop offset="1" stop-color="#182e45"/></linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#799ab7" stroke-opacity=".13"/></pattern>
+  <clipPath id="clip"><rect width="1200" height="320" rx="18"/></clipPath>
+ </defs>
+ <g clip-path="url(#clip)">
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)"/>
+  <path d="M746 321C761 177 917 76 1200 68M685 324C715 133 922 5 1200 8M807 322C842 223 991 156 1200 148" stroke="#698cae" stroke-width="1.5" fill="none" opacity=".60"/>
+  <path d="M694 286L1200 50M937 0L1046 320" stroke="#87acca" opacity=".19" stroke-dasharray="5 8" fill="none"/>
+  <circle cx="1020" cy="91" r="76" fill="none" stroke="#9bb8d3" stroke-opacity=".25"/>
+  <circle cx="1020" cy="91" r="54" fill="none" stroke="#9bb8d3" stroke-opacity=".2" stroke-dasharray="2 8"/>
+  <circle cx="1020" cy="91" r="5" fill="#a6c3de"/>
+  <circle cx="882" cy="185" r="5" fill="#8aafce"/><circle cx="1137" cy="78" r="3" fill="#d2e7f8"/>
+  <path d="M58 48H168" stroke="#779dbd" stroke-width="3"/>
+  <text x="58" y="158" font-family="Arial, DejaVu Sans, sans-serif" font-size="100" font-weight="700" letter-spacing="2" fill="#f2f6fa">BArC</text>
+  <text x="63" y="205" font-family="Arial, DejaVu Sans, sans-serif" font-size="22" letter-spacing="3" font-weight="600" fill="#a9c7df">AEROSPACE ENGINEERING &amp; DEVELOPMENT</text>
+  <text x="63" y="258" font-family="Arial, DejaVu Sans, sans-serif" font-size="19" fill="#d0dce8">Modular software. Traceable engineering. Evidence-led development.</text>
+  <path d="M0 318H1200" stroke="#7fa5c6" stroke-width="4"/>
+ </g>
+</svg>
